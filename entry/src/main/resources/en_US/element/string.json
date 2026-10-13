@@ -1,0 +1,1540 @@
+{
+    "string": [
+        {
+            "name": "module_desc",
+            "value": "FlowDay cross-device context assistant"
+        },
+        {
+            "name": "EntryAbility_desc",
+            "value": "FlowDay"
+        },
+        {
+            "name": "EntryAbility_label",
+            "value": "FlowDay"
+        },
+        {
+            "name": "FlowDayFormAbility_desc",
+            "value": "FlowDay home-screen card"
+        },
+        {
+            "name": "form_flowday_card_desc",
+            "value": "Status, next task, timer, completion rate"
+        },
+        {
+            "name": "form_card_title",
+            "value": "FlowDay"
+        },
+        {
+            "name": "app_title",
+            "value": "FlowDay"
+        },
+        {
+            "name": "app_subtitle",
+            "value": "Cross-device context assistant"
+        },
+        {
+            "name": "tab_timeline",
+            "value": "Home"
+        },
+        {
+            "name": "tab_tasks",
+            "value": "Tasks"
+        },
+        {
+            "name": "tab_focus",
+            "value": "Focus"
+        },
+        {
+            "name": "tab_review",
+            "value": "Review"
+        },
+        {
+            "name": "tab_settings",
+            "value": "Settings"
+        },
+        {
+            "name": "home_greeting",
+            "value": "Good Evening!"
+        },
+        {
+            "name": "home_greeting_morning",
+            "value": "Good morning ☀️"
+        },
+        {
+            "name": "home_greeting_afternoon",
+            "value": "Good afternoon"
+        },
+        {
+            "name": "home_greeting_evening",
+            "value": "Good evening 🌙"
+        },
+        {
+            "name": "home_weekly_tasks",
+            "value": "My Weekly Tasks"
+        },
+        {
+            "name": "home_weekly_placeholder_title_1",
+            "value": "Pick one small step for today"
+        },
+        {
+            "name": "home_weekly_placeholder_title_2",
+            "value": "Leave space for tomorrow’s review"
+        },
+        {
+            "name": "home_weekly_placeholder_cat_1",
+            "value": "Today"
+        },
+        {
+            "name": "home_weekly_placeholder_cat_2",
+            "value": "Tomorrow"
+        },
+        {
+            "name": "home_weekly_placeholder_pri_1",
+            "value": "Start"
+        },
+        {
+            "name": "home_weekly_placeholder_pri_2",
+            "value": "Pace"
+        },
+        {
+            "name": "home_today_tasks",
+            "value": "Today’s Tasks"
+        },
+        {
+            "name": "home_headline_habits",
+            "value": "Let’s build today’s rhythm 🙌"
+        },
+        {
+            "name": "home_next_reminder_title",
+            "value": "Next reminder"
+        },
+        {
+            "name": "home_task_category_default",
+            "value": "Today"
+        },
+        {
+            "name": "home_feature_card_title",
+            "value": "Today · FlowDay"
+        },
+        {
+            "name": "home_feature_card_subtitle",
+            "value": "Small steps, steady progress"
+        },
+        {
+            "name": "home_feature_progress_label",
+            "value": "Progress"
+        },
+        {
+            "name": "home_streak_secondary_title",
+            "value": "Streak"
+        },
+        {
+            "name": "home_streak_secondary_sub",
+            "value": "Keep the momentum"
+        },
+        {
+            "name": "home_section_in_progress",
+            "value": "In Progress"
+        },
+        {
+            "name": "home_tasks_pending_suffix",
+            "value": "Tasks Pending"
+        },
+        {
+            "name": "home_today_tasks_empty_title",
+            "value": "No tasks for today yet"
+        },
+        {
+            "name": "home_today_tasks_empty_hint",
+            "value": "Tap the round + in the bottom-right corner to add your first task."
+        },
+        {
+            "name": "home_in_progress_all_done_title",
+            "value": "Nothing in progress"
+        },
+        {
+            "name": "home_in_progress_all_done_hint",
+            "value": "All today's tasks are checked off. View completed items on the Tasks tab."
+        },
+        {
+            "name": "task_time_not_set",
+            "value": "No time set"
+        },
+        {
+            "name": "tasks_page_title",
+            "value": "Projects"
+        },
+        {
+            "name": "tasks_showing_suffix",
+            "value": "Tasks Showing"
+        },
+        {
+            "name": "tasks_search_placeholder_new",
+            "value": "Search tasks, status or priority"
+        },
+        {
+            "name": "archive_done_enhanced",
+            "value": "Archive Done"
+        },
+        {
+            "name": "copy_list_enhanced",
+            "value": "Copy List"
+        },
+        {
+            "name": "no_matching_tasks_title",
+            "value": "No matching tasks"
+        },
+        {
+            "name": "no_matching_tasks_detail",
+            "value": "Adjust filters or add a new task from Home."
+        },
+        {
+            "name": "focus_session_title",
+            "value": "Focus Session"
+        },
+        {
+            "name": "focus_running_subtitle",
+            "value": "Running now"
+        },
+        {
+            "name": "focus_ready_subtitle",
+            "value": "Choose a mode and start"
+        },
+        {
+            "name": "focus_goal_placeholder_new",
+            "value": "What do you want to finish?"
+        },
+        {
+            "name": "focus_pomodoro",
+            "value": "Pomodoro"
+        },
+        {
+            "name": "focus_deep",
+            "value": "Deep"
+        },
+        {
+            "name": "focus_flow",
+            "value": "Flow"
+        },
+        {
+            "name": "minute_5_short",
+            "value": "5 min"
+        },
+        {
+            "name": "minute_15_short",
+            "value": "15 min"
+        },
+        {
+            "name": "minute_25_short",
+            "value": "25 min"
+        },
+        {
+            "name": "minute_45_short",
+            "value": "45 min"
+        },
+        {
+            "name": "minute_60_short",
+            "value": "60 min"
+        },
+        {
+            "name": "minute_90_short",
+            "value": "90 min"
+        },
+        {
+            "name": "review_page_title",
+            "value": "Review"
+        },
+        {
+            "name": "review_page_subtitle",
+            "value": "Today’s progress summary"
+        },
+        {
+            "name": "review_chart_this_week",
+            "value": "This week"
+        },
+        {
+            "name": "review_chart_today_short",
+            "value": "Today"
+        },
+        {
+            "name": "review_dashboard_streak",
+            "value": "Day\nstreak"
+        },
+        {
+            "name": "review_dashboard_done_today",
+            "value": "Done\ntoday"
+        },
+        {
+            "name": "review_dashboard_avg_focus",
+            "value": "Avg\nfocus"
+        },
+        {
+            "name": "review_dashboard_avg_focus_none",
+            "value": "—"
+        },
+        {
+            "name": "review_dashboard_best_day",
+            "value": "Peak\nday"
+        },
+        {
+            "name": "review_30day_card_title",
+            "value": "30-day completion rate"
+        },
+        {
+            "name": "review_30day_card_subtitle",
+            "value": "Average on days that had tasks"
+        },
+        {
+            "name": "review_top_priority_title",
+            "value": "Top priority"
+        },
+        {
+            "name": "review_top_priority_sub",
+            "value": "Most common label in 30 days"
+        },
+        {
+            "name": "review_top_priority_entries_unit",
+            "value": "tasks"
+        },
+        {
+            "name": "completed_title",
+            "value": "Completed"
+        },
+        {
+            "name": "focus_runs_label",
+            "value": "Focus\nsessions"
+        },
+        {
+            "name": "focus_minutes_label",
+            "value": "Focus Minutes"
+        },
+        {
+            "name": "next_up_title",
+            "value": "Next Up"
+        },
+        {
+            "name": "settings_page_title",
+            "value": "Settings"
+        },
+        {
+            "name": "settings_page_subtitle",
+            "value": "Data, reminders and preferences"
+        },
+        {
+            "name": "settings_back",
+            "value": "Back"
+        },
+        {
+            "name": "settings_section_general",
+            "value": "General"
+        },
+        {
+            "name": "settings_section_data",
+            "value": "Data & security"
+        },
+        {
+            "name": "settings_section_reminders",
+            "value": "Reminders"
+        },
+        {
+            "name": "settings_section_about",
+            "value": "About & support"
+        },
+        {
+            "name": "settings_nav_theme_title",
+            "value": "Appearance & theme"
+        },
+        {
+            "name": "settings_nav_theme_sub",
+            "value": "Accent colors and light/dark appearance"
+        },
+        {
+            "name": "settings_nav_ai_title",
+            "value": "AI services"
+        },
+        {
+            "name": "settings_nav_ai_sub",
+            "value": "Model provider, API keys, and endpoints"
+        },
+        {
+            "name": "settings_detail_ai",
+            "value": "AI services"
+        },
+        {
+            "name": "ai_service_purpose_title",
+            "value": "What AI does in FlowDay"
+        },
+        {
+            "name": "ai_service_purpose_body",
+            "value": "When network access is allowed, AI can turn informal notes into actionable tasks and help draft review summaries. Whether it runs depends on what you trigger.\n\nThe settings below connect a chat-completion provider (vendor API key or your own HTTPS endpoint), plus an optional remote split URL. Requests go only to servers you configure; FlowDay does not host them."
+        },
+        {
+            "name": "ai_service_config_hint",
+            "value": "After you configure access, those features can use your model; leave keys or URLs empty to keep using on-device rules."
+        },
+        {
+            "name": "settings_nav_templates_title",
+            "value": "Automation templates"
+        },
+        {
+            "name": "settings_nav_templates_sub",
+            "value": "Jump into common setups and spawn next actions"
+        },
+        {
+            "name": "settings_nav_reminders_title",
+            "value": "Reminders"
+        },
+        {
+            "name": "settings_nav_reminders_sub",
+            "value": "Pending and daily checklist"
+        },
+        {
+            "name": "settings_nav_data_title",
+            "value": "Data & backup"
+        },
+        {
+            "name": "settings_nav_data_sub",
+            "value": "Envelope export, merge or replace import, clear"
+        },
+        {
+            "name": "settings_nav_about_title",
+            "value": "About FlowDay"
+        },
+        {
+            "name": "settings_nav_about_sub",
+            "value": "Version and onboarding"
+        },
+        {
+            "name": "settings_detail_theme",
+            "value": "Appearance & theme"
+        },
+        {
+            "name": "settings_detail_templates",
+            "value": "Automation templates"
+        },
+        {
+            "name": "settings_detail_reminders",
+            "value": "Reminders"
+        },
+        {
+            "name": "settings_detail_about",
+            "value": "About & support"
+        },
+        {
+            "name": "settings_ai_section_title",
+            "value": "Remote AI (optional)"
+        },
+        {
+            "name": "settings_ai_split_hint",
+            "value": "Split API HTTPS URL"
+        },
+        {
+            "name": "settings_quick_actions_title",
+            "value": "Quick actions"
+        },
+        {
+            "name": "settings_quick_action_add_task",
+            "value": "Add task"
+        },
+        {
+            "name": "settings_quick_action_start_focus",
+            "value": "Start focus"
+        },
+        {
+            "name": "settings_quick_action_view_report",
+            "value": "Weekly report"
+        },
+        {
+            "name": "settings_quick_action_export",
+            "value": "Export data"
+        },
+        {
+            "name": "ai_provider_label",
+            "value": "Provider"
+        },
+        {
+            "name": "ai_provider_name_custom",
+            "value": "Custom HTTP"
+        },
+        {
+            "name": "ai_provider_name_ernern",
+            "value": "ERNIE Bot"
+        },
+        {
+            "name": "ai_provider_name_openai",
+            "value": "OpenAI"
+        },
+        {
+            "name": "ai_provider_name_siliconflow",
+            "value": "SiliconFlow"
+        },
+        {
+            "name": "ai_provider_button_custom",
+            "value": "Custom"
+        },
+        {
+            "name": "ai_provider_button_ernern",
+            "value": "ERNIE"
+        },
+        {
+            "name": "ai_provider_button_siliconflow",
+            "value": "Silicon"
+        },
+        {
+            "name": "ai_api_key_label",
+            "value": "API key"
+        },
+        {
+            "name": "ai_api_key_placeholder",
+            "value": "Enter API key"
+        },
+        {
+            "name": "ai_endpoint_label",
+            "value": "API base URL"
+        },
+        {
+            "name": "ai_endpoint_placeholder",
+            "value": "https://your-server.example/v1/chat"
+        },
+        {
+            "name": "ai_model_label",
+            "value": "Model name"
+        },
+        {
+            "name": "ai_model_placeholder",
+            "value": "e.g. gpt-3.5-turbo"
+        },
+        {
+            "name": "settings_reminder_list_title",
+            "value": "Current reminders"
+        },
+        {
+            "name": "settings_open_guide_button",
+            "value": "Open onboarding"
+        },
+        {
+            "name": "data_management_title",
+            "value": "Data Management"
+        },
+        {
+            "name": "export_data_title",
+            "value": "Export data"
+        },
+        {
+            "name": "export_data_detail",
+            "value": "Copy JSON with version and export time (legacy plain backup still supported)"
+        },
+        {
+            "name": "import_data_title",
+            "value": "Import data"
+        },
+        {
+            "name": "import_data_detail",
+            "value": "Restore from clipboard; merge by day or replace entire library"
+        },
+        {
+            "name": "settings_data_local_card_title",
+            "value": "Local data on this device"
+        },
+        {
+            "name": "data_backup_capability_hint",
+            "value": "Import validates dates and snapshot fields. Merge keeps this device’s theme, appearance, and AI settings."
+        },
+        {
+            "name": "import_backup_dialog_title",
+            "value": "Import clipboard backup?"
+        },
+        {
+            "name": "import_backup_merge_hint",
+            "value": "Merge: combine day records; for the same calendar day, the backup wins. Theme and AI stay on this device."
+        },
+        {
+            "name": "import_backup_replace_hint",
+            "value": "Replace: entire library follows the backup (including theme, templates, reminders) and scheduled agent reminders are cancelled."
+        },
+        {
+            "name": "import_backup_merge_action",
+            "value": "Merge days"
+        },
+        {
+            "name": "import_backup_replace_action",
+            "value": "Replace all"
+        },
+        {
+            "name": "import_backup_ok_merge",
+            "value": "Merged day records and saved"
+        },
+        {
+            "name": "clear_data_title",
+            "value": "Clear all data"
+        },
+        {
+            "name": "clear_data_detail",
+            "value": "Requires confirmation"
+        },
+        {
+            "name": "clear_data_confirm_title",
+            "value": "Clear all data?"
+        },
+        {
+            "name": "clear_data_confirm_detail",
+            "value": "This deletes tasks, timeline, reminders, templates, AI endpoints, and appearance settings, then returns FlowDay to its initial state."
+        },
+        {
+            "name": "clear_data_confirm_action",
+            "value": "Clear"
+        },
+        {
+            "name": "settings_data_week_report_title",
+            "value": "Generate 7-day report"
+        },
+        {
+            "name": "settings_data_week_report_detail",
+            "value": "Summarize completion and focus from saved records for the last week; logs to timeline"
+        },
+        {
+            "name": "settings_data_month_report_title",
+            "value": "Generate 30-day report"
+        },
+        {
+            "name": "settings_data_month_report_detail",
+            "value": "Summarize the last month and log it to the timeline"
+        },
+        {
+            "name": "settings_data_copy_report_title",
+            "value": "Copy full period report"
+        },
+        {
+            "name": "settings_data_copy_report_detail",
+            "value": "Copy the latest weekly or monthly report text to the clipboard"
+        },
+        {
+            "name": "settings_data_archive_done_title",
+            "value": "Archive completed tasks"
+        },
+        {
+            "name": "settings_data_archive_done_detail",
+            "value": "Remove completed items from today’s task list (see timeline for the archive entry)"
+        },
+        {
+            "name": "toast_clear_all_done",
+            "value": "All local data has been cleared"
+        },
+        {
+            "name": "no_completed_tasks_detail",
+            "value": "No completed items yet. Finish one small action first."
+        },
+        {
+            "name": "no_open_tasks_detail",
+            "value": "No open tasks right now. Review the day or plan tomorrow."
+        },
+        {
+            "name": "reminder_title_new",
+            "value": "Reminder Center"
+        },
+        {
+            "name": "reminder_title_input",
+            "value": "Reminder title"
+        },
+        {
+            "name": "theme_appearance_title",
+            "value": "Theme & Appearance"
+        },
+        {
+            "name": "about_flowday_detail_new",
+            "value": "FlowDay keeps tasks, context switches and focus sessions in one lightweight daily workflow."
+        },
+        {
+            "name": "timeline_home_title",
+            "value": "Today timeline"
+        },
+        {
+            "name": "status_switch_menu",
+            "value": "Context"
+        },
+        {
+            "name": "task_section_next",
+            "value": "Next action"
+        },
+        {
+            "name": "task_section_today",
+            "value": "Today"
+        },
+        {
+            "name": "review_dashboard_title",
+            "value": "Daily review"
+        },
+        {
+            "name": "review_done_block",
+            "value": "Completed today"
+        },
+        {
+            "name": "review_open_block",
+            "value": "Incomplete"
+        },
+        {
+            "name": "review_tomorrow_tip",
+            "value": "Tomorrow tips"
+        },
+        {
+            "name": "focus_immersive_title",
+            "value": "Focus goal"
+        },
+        {
+            "name": "focus_immersive_footer",
+            "value": "Stay focused and build today’s focus minutes."
+        },
+        {
+            "name": "mine_section_title",
+            "value": "Settings & sync"
+        },
+        {
+            "name": "mine_section_subtitle",
+            "value": "Reminders, devices, templates & privacy"
+        },
+        {
+            "name": "quick_add_expand",
+            "value": "Quick add task"
+        },
+        {
+            "name": "timeline_fab_hint",
+            "value": "Tap + to capture thoughts and add tasks."
+        },
+        {
+            "name": "timeline_no_next_step",
+            "value": "No next action yet — add tasks or use +."
+        },
+        {
+            "name": "jump_tasks_short",
+            "value": "Tasks"
+        },
+        {
+            "name": "jump_focus_short",
+            "value": "Focus"
+        },
+        {
+            "name": "jump_timeline_short",
+            "value": "Timeline"
+        },
+        {
+            "name": "task_tab_quick_hint",
+            "value": "Filter and edit here; Timeline sorts by time."
+        },
+        {
+            "name": "toast_task_added_one",
+            "value": "Added to today’s tasks"
+        },
+        {
+            "name": "toast_tasks_added_batch",
+            "value": "Tasks captured and added"
+        },
+        {
+            "name": "review_stat_go_tasks",
+            "value": "Open task list"
+        },
+        {
+            "name": "about_section_title",
+            "value": "About FlowDay"
+        },
+        {
+            "name": "about_tagline_short",
+            "value": "Cross-device context · timeline & focus review"
+        },
+        {
+            "name": "next_step_prefix",
+            "value": "Next:"
+        },
+        {
+            "name": "today_done",
+            "value": "Done today"
+        },
+        {
+            "name": "focus_countdown",
+            "value": "Focus countdown"
+        },
+        {
+            "name": "current_focus",
+            "value": "Current focus"
+        },
+        {
+            "name": "completion_rate",
+            "value": "Completion rate"
+        },
+        {
+            "name": "today_progress",
+            "value": "Today progress"
+        },
+        {
+            "name": "dashboard_hint",
+            "value": "FlowDay connects tasks, status, and devices into one workflow."
+        },
+        {
+            "name": "date_today",
+            "value": "Today"
+        },
+        {
+            "name": "date_tomorrow",
+            "value": "Tomorrow"
+        },
+        {
+            "name": "date_history",
+            "value": "History"
+        },
+        {
+            "name": "service_card_title",
+            "value": "Atomic service card"
+        },
+        {
+            "name": "service_card_subtitle",
+            "value": "Shows status, next task, and focus timer on the desktop"
+        },
+        {
+            "name": "service_card_preview",
+            "value": "Card preview"
+        },
+        {
+            "name": "next_task",
+            "value": "Next task"
+        },
+        {
+            "name": "focus_time",
+            "value": "Focus time"
+        },
+        {
+            "name": "open_tasks",
+            "value": "Open tasks"
+        },
+        {
+            "name": "current_status_card",
+            "value": "Current status"
+        },
+        {
+            "name": "running",
+            "value": "Running"
+        },
+        {
+            "name": "idle",
+            "value": "Idle"
+        },
+        {
+            "name": "context_status",
+            "value": "Context status"
+        },
+        {
+            "name": "context_status_subtitle",
+            "value": "Let devices adapt reminders and workflow to your context"
+        },
+        {
+            "name": "focus_mode",
+            "value": "Focus mode"
+        },
+        {
+            "name": "focus_mode_subtitle",
+            "value": "Tell FlowDay what you want to protect right now."
+        },
+        {
+            "name": "focus_goal_placeholder",
+            "value": "Enter your focus goal"
+        },
+        {
+            "name": "minute_25",
+            "value": "25 minutes"
+        },
+        {
+            "name": "minute_45",
+            "value": "45 minutes"
+        },
+        {
+            "name": "minute_90",
+            "value": "90 minutes"
+        },
+        {
+            "name": "start_focus",
+            "value": "Start focus"
+        },
+        {
+            "name": "pause_focus",
+            "value": "Pause focus"
+        },
+        {
+            "name": "focus_pause_chip",
+            "value": "Pause"
+        },
+        {
+            "name": "focus_start_chip",
+            "value": "Start"
+        },
+        {
+            "name": "focus_ring_caption",
+            "value": "Focus time"
+        },
+        {
+            "name": "reset",
+            "value": "Reset"
+        },
+        {
+            "name": "ai_task_title",
+            "value": "AI task tidy-up"
+        },
+        {
+            "name": "ai_task_subtitle",
+            "value": "Turn scattered notes into concrete next steps"
+        },
+        {
+            "name": "capture_placeholder",
+            "value": "e.g. submit the report tomorrow, call the client this afternoon, study English tonight"
+        },
+        {
+            "name": "organize_action",
+            "value": "Organize into next steps"
+        },
+        {
+            "name": "copy_review",
+            "value": "Copy review text"
+        },
+        {
+            "name": "copy_summary",
+            "value": "Copy today's summary"
+        },
+        {
+            "name": "clipboard_ok",
+            "value": "Copied to clipboard"
+        },
+        {
+            "name": "clipboard_fail",
+            "value": "Copy failed. Please try again."
+        },
+        {
+            "name": "copy_period_report",
+            "value": "Copy weekly / monthly report text"
+        },
+        {
+            "name": "copy_task_list",
+            "value": "Copy current list (filters applied)"
+        },
+        {
+            "name": "copy_task_list_empty",
+            "value": "No tasks to copy"
+        },
+        {
+            "name": "copy_timeline_list",
+            "value": "Copy current timeline (filters applied)"
+        },
+        {
+            "name": "copy_timeline_empty",
+            "value": "No timeline entries to copy"
+        },
+        {
+            "name": "ai_split_url_title",
+            "value": "Optional · Remote split API"
+        },
+        {
+            "name": "ai_split_url_subtitle",
+            "value": "HTTPS endpoint you host: POST JSON {\"text\":\"…\"}, response {\"lines\":[\"…\"]}. Leave empty to always use on-device rules; requests go only to your URL, not FlowDay servers."
+        },
+        {
+            "name": "ai_split_url_placeholder",
+            "value": "https://your-server.example/api/split"
+        },
+        {
+            "name": "internet_permission_reason",
+            "value": "Network is used only when a remote split URL is set and fragment text is sent to your server."
+        },
+        {
+            "name": "ai_split_permission_denied",
+            "value": "Network permission denied; skipped remote split and used local rules."
+        },
+        {
+            "name": "ai_split_remote_failed",
+            "value": "Remote split unavailable (network or invalid response); fell back to local rules."
+        },
+        {
+            "name": "ai_split_nothing_extracted",
+            "value": "Could not extract items; separate multiple entries with commas, semicolons, or new lines."
+        },
+        {
+            "name": "quick_add_title",
+            "value": "Quick add task"
+        },
+        {
+            "name": "quick_add_subtitle",
+            "value": "Log one clear action tied to your current context."
+        },
+        {
+            "name": "manual_task_placeholder",
+            "value": "e.g. send your advisor the revised draft"
+        },
+        {
+            "name": "add_task_dialog_title",
+            "value": "Add task"
+        },
+        {
+            "name": "add_to_today",
+            "value": "Add to today's tasks"
+        },
+        {
+            "name": "device_handoff",
+            "value": "Cross-device handoff"
+        },
+        {
+            "name": "device_handoff_subtitle",
+            "value": "Push current status to the best device for the moment."
+        },
+        {
+            "name": "automation_templates",
+            "value": "Automation templates"
+        },
+        {
+            "name": "automation_templates_subtitle",
+            "value": "Jump into common scenes and generate next steps."
+        },
+        {
+            "name": "apply",
+            "value": "Apply"
+        },
+        {
+            "name": "custom_template_name_placeholder",
+            "value": "Name this scene template"
+        },
+        {
+            "name": "custom_template_hint",
+            "value": "Saves context, focus length, goal, and default priority."
+        },
+        {
+            "name": "save_template",
+            "value": "Save template"
+        },
+        {
+            "name": "delete_template",
+            "value": "Delete"
+        },
+        {
+            "name": "open_reminders",
+            "value": "Open reminders"
+        },
+        {
+            "name": "due_reminders",
+            "value": "Due now"
+        },
+        {
+            "name": "reminder_title_placeholder",
+            "value": "Reminder text; empty uses next task"
+        },
+        {
+            "name": "reminder_time_placeholder",
+            "value": "Time, e.g. 16:30"
+        },
+        {
+            "name": "reminder_time_section_title",
+            "value": "Reminder time"
+        },
+        {
+            "name": "reminder_time_picker_hint",
+            "value": "Use the wheels below (24-hour)"
+        },
+        {
+            "name": "add_reminder",
+            "value": "Add reminder"
+        },
+        {
+            "name": "reminder_done",
+            "value": "Done"
+        },
+        {
+            "name": "reminder_due",
+            "value": "Due now"
+        },
+        {
+            "name": "reminder_waiting",
+            "value": "Waiting"
+        },
+        {
+            "name": "reminder_expired",
+            "value": "Expired"
+        },
+        {
+            "name": "reminder_future",
+            "value": "Future day"
+        },
+        {
+            "name": "reminder_belongs_prefix",
+            "value": "Date"
+        },
+        {
+            "name": "complete_reminder",
+            "value": "Complete"
+        },
+        {
+            "name": "empty_reminders_title",
+            "value": "No reminders"
+        },
+        {
+            "name": "empty_reminders_detail",
+            "value": "Set a time on a next task; FlowDay will mark it due in the reminder center."
+        },
+        {
+            "name": "today_tasks",
+            "value": "Today's tasks"
+        },
+        {
+            "name": "today_tasks_subtitle",
+            "value": "Tap a task to toggle completion."
+        },
+        {
+            "name": "archive_done",
+            "value": "Archive completed"
+        },
+        {
+            "name": "change_priority",
+            "value": "Priority"
+        },
+        {
+            "name": "edit_task",
+            "value": "Edit"
+        },
+        {
+            "name": "edit_task_title",
+            "value": "Edit task"
+        },
+        {
+            "name": "task_editor_field_title",
+            "value": "Task title"
+        },
+        {
+            "name": "task_editor_field_date",
+            "value": "Date"
+        },
+        {
+            "name": "task_editor_field_time",
+            "value": "Time"
+        },
+        {
+            "name": "task_editor_field_priority",
+            "value": "Priority"
+        },
+        {
+            "name": "task_time_placeholder",
+            "value": "Time or phase, e.g. 10:30"
+        },
+        {
+            "name": "cancel",
+            "value": "Cancel"
+        },
+        {
+            "name": "save_task",
+            "value": "Save"
+        },
+        {
+            "name": "delete_task_title",
+            "value": "Delete this task?"
+        },
+        {
+            "name": "confirm_delete",
+            "value": "Delete"
+        },
+        {
+            "name": "delete_task",
+            "value": "Delete"
+        },
+        {
+            "name": "task_search_placeholder",
+            "value": "Search tasks, time, status, or priority"
+        },
+        {
+            "name": "focus_result_title",
+            "value": "Log focus outcome"
+        },
+        {
+            "name": "focus_result_placeholder",
+            "value": "What you finished, blockers, or what to pick up next."
+        },
+        {
+            "name": "skip",
+            "value": "Skip"
+        },
+        {
+            "name": "save_result",
+            "value": "Save outcome"
+        },
+        {
+            "name": "history_stats_title",
+            "value": "Historical completion"
+        },
+        {
+            "name": "history_stats_subtitle",
+            "value": "Aggregates task completion from saved days."
+        },
+        {
+            "name": "history_done_total",
+            "value": "Total completed"
+        },
+        {
+            "name": "history_average_rate",
+            "value": "Average completion rate"
+        },
+        {
+            "name": "history_day_count",
+            "value": "Days recorded"
+        },
+        {
+            "name": "history_best_day",
+            "value": "Best day"
+        },
+        {
+            "name": "period_report_title",
+            "value": "Weekly / monthly report"
+        },
+        {
+            "name": "period_report_subtitle",
+            "value": "Roll up saved days into a period report for review and copying."
+        },
+        {
+            "name": "generate_weekly_report",
+            "value": "Generate weekly report"
+        },
+        {
+            "name": "generate_monthly_report",
+            "value": "Generate monthly report"
+        },
+        {
+            "name": "onboarding_title",
+            "value": "Get started with FlowDay"
+        },
+        {
+            "name": "onboarding_subtitle",
+            "value": "Manage status, next actions, focus timer, and evening review in one place."
+        },
+        {
+            "name": "onboarding_step_status",
+            "value": "Pick your context first"
+        },
+        {
+            "name": "onboarding_step_status_detail",
+            "value": "Focus, commute, meeting, study, and rest change what we suggest next."
+        },
+        {
+            "name": "onboarding_step_capture",
+            "value": "Capture fragments for AI tidy-up"
+        },
+        {
+            "name": "onboarding_step_capture_detail",
+            "value": "This build splits locally; it does not call external LLM APIs."
+        },
+        {
+            "name": "onboarding_step_focus",
+            "value": "Start a focus session"
+        },
+        {
+            "name": "onboarding_step_focus_detail",
+            "value": "25 / 45 / 90 minute presets sync to the status card and timeline."
+        },
+        {
+            "name": "onboarding_step_review",
+            "value": "Review in the evening"
+        },
+        {
+            "name": "onboarding_step_review_detail",
+            "value": "Reviews and summaries are saved by date for the next day."
+        },
+        {
+            "name": "onboarding_privacy_note",
+            "value": "Data: tasks, timeline, reviews, and onboarding state stay in on-device RDB; service cards show only summaries already in the app; task content is not uploaded before real AI integration."
+        },
+        {
+            "name": "onboarding_start",
+            "value": "Go to today"
+        },
+        {
+            "name": "privacy_title",
+            "value": "Privacy & data"
+        },
+        {
+            "name": "privacy_subtitle",
+            "value": "This MVP keeps data local first; we will confirm again before AI or cross-device sync."
+        },
+        {
+            "name": "view_guide",
+            "value": "View onboarding"
+        },
+        {
+            "name": "theme_title",
+            "value": "Accent color"
+        },
+        {
+            "name": "theme_subtitle",
+            "value": "Adjust primary buttons, states, and chart highlights."
+        },
+        {
+            "name": "appearance_title",
+            "value": "Appearance"
+        },
+        {
+            "name": "appearance_subtitle",
+            "value": "Light, dark, or follow system; works with accent color."
+        },
+        {
+            "name": "appearance_system",
+            "value": "Follow system"
+        },
+        {
+            "name": "appearance_light",
+            "value": "Light"
+        },
+        {
+            "name": "appearance_dark",
+            "value": "Dark"
+        },
+        {
+            "name": "privacy_local_title",
+            "value": "On-device storage"
+        },
+        {
+            "name": "privacy_local_detail",
+            "value": "Tasks, timeline, reviews, summaries, and dates live in local RDB; first launch migrates legacy Preferences and clears old keys."
+        },
+        {
+            "name": "privacy_ai_title",
+            "value": "AI status"
+        },
+        {
+            "name": "privacy_ai_detail",
+            "value": "Reviews default to local rules; capture area can use your HTTPS split API (see Optional remote split). Traffic goes only to your endpoint."
+        },
+        {
+            "name": "privacy_card_title",
+            "value": "Card data"
+        },
+        {
+            "name": "privacy_card_detail",
+            "value": "In-app preview and home-screen cards share the same local summaries (status, next task, countdown, completion rate); saving tries to refresh added cards."
+        },
+        {
+            "name": "about_privacy_open_policy",
+            "value": "View privacy policy (web)"
+        },
+        {
+            "name": "toast_open_link_failed",
+            "value": "Could not open the link. Check network or the system browser."
+        },
+        {
+            "name": "copy_day_snapshot_export",
+            "value": "Copy today's snapshot text (backup)"
+        },
+        {
+            "name": "copy_day_snapshot_detail",
+            "value": "Copy today’s summary to clipboard (smaller than full backup)"
+        },
+        {
+            "name": "copy_full_store_backup",
+            "value": "Copy full data backup (JSON)"
+        },
+        {
+            "name": "ai_split_url_https_only",
+            "value": "Remote split accepts https:// URLs only; using local rules instead."
+        },
+        {
+            "name": "import_backup_from_clipboard",
+            "value": "Import backup from clipboard (JSON)"
+        },
+        {
+            "name": "import_backup_clipboard_empty",
+            "value": "Clipboard is empty; copy the full backup JSON first."
+        },
+        {
+            "name": "import_backup_invalid",
+            "value": "Could not parse; use JSON from Copy full data backup in this app."
+        },
+        {
+            "name": "import_backup_ok",
+            "value": "Imported and saved; UI now reflects the backup."
+        },
+        {
+            "name": "import_backup_fail",
+            "value": "Import failed; check clipboard permission or JSON integrity."
+        },
+        {
+            "name": "empty_tasks_title",
+            "value": "No matching tasks"
+        },
+        {
+            "name": "empty_tasks_detail",
+            "value": "Change filters or add a new next action."
+        },
+        {
+            "name": "timeline_title",
+            "value": "Today's timeline"
+        },
+        {
+            "name": "timeline_subtitle",
+            "value": "String status, tasks, and review into one day."
+        },
+        {
+            "name": "empty_timeline_title",
+            "value": "No timeline yet"
+        },
+        {
+            "name": "empty_timeline_detail",
+            "value": "Finish focus, switch status, or add tasks to see entries here."
+        },
+        {
+            "name": "review_title",
+            "value": "Evening review"
+        },
+        {
+            "name": "review_subtitle",
+            "value": "What you finished, what slipped, what to do tomorrow"
+        },
+        {
+            "name": "generate_ai_review",
+            "value": "Generate AI review"
+        },
+        {
+            "name": "generate_today_summary",
+            "value": "Generate today's summary"
+        },
+        {
+            "name": "reset_today",
+            "value": "Reset today"
+        },
+        {
+            "name": "priority_urgent",
+            "value": "Urgent"
+        },
+        {
+            "name": "priority_important",
+            "value": "Important"
+        },
+        {
+            "name": "priority_normal",
+            "value": "Normal"
+        },
+        {
+            "name": "filter_all",
+            "value": "All"
+        },
+        {
+            "name": "filter_todo",
+            "value": "Open tasks"
+        },
+        {
+            "name": "filter_high",
+            "value": "High priority"
+        },
+        {
+            "name": "filter_done",
+            "value": "Completed"
+        },
+        {
+            "name": "filter_task",
+            "value": "Tasks"
+        },
+        {
+            "name": "filter_focus",
+            "value": "Focus"
+        },
+        {
+            "name": "filter_review",
+            "value": "Review"
+        },
+        {
+            "name": "device_phone",
+            "value": "Phone"
+        },
+        {
+            "name": "device_watch",
+            "value": "Watch"
+        },
+        {
+            "name": "device_tablet",
+            "value": "Tablet"
+        },
+        {
+            "name": "device_screen",
+            "value": "Smart screen"
+        },
+        {
+            "name": "device_phone_role",
+            "value": "Quick entry"
+        },
+        {
+            "name": "device_watch_role",
+            "value": "Status triggers"
+        },
+        {
+            "name": "device_tablet_role",
+            "value": "Planning board"
+        },
+        {
+            "name": "device_screen_role",
+            "value": "Evening review"
+        },
+        {
+            "name": "toast_save_failed",
+            "value": "Could not save. Please try again."
+        },
+        {
+            "name": "toast_load_failed",
+            "value": "Could not load local data."
+        },
+        {
+            "name": "reminder_time_invalid",
+            "value": "Use 24-hour time, e.g. 16:30"
+        },
+        {
+            "name": "focus_goal_required",
+            "value": "Add a focus goal before starting."
+        },
+        {
+            "name": "focus_custom_minutes_suffix",
+            "value": " min (custom)"
+        },
+        {
+            "name": "network_info_permission_reason",
+            "value": "Check network connectivity for HUAWEI ID services"
+        },
+        {
+            "name": "agent_reminder_permission_reason",
+            "value": "Deliver reminder notifications at the scheduled time via the system agent"
+        },
+        {
+            "name": "account_not_logged_in",
+            "value": "Not signed in"
+        },
+        {
+            "name": "account_tap_bind_hint",
+            "value": "Tap to sign in with HUAWEI ID"
+        },
+        {
+            "name": "account_huawei_bound_hint",
+            "value": "HUAWEI ID linked"
+        },
+        {
+            "name": "account_login_sheet_title",
+            "value": "HUAWEI ID sign-in"
+        },
+        {
+            "name": "account_login_sheet_close",
+            "value": "Close"
+        },
+        {
+            "name": "account_bind_success",
+            "value": "HUAWEI ID linked"
+        },
+        {
+            "name": "account_logout",
+            "value": "Sign out"
+        },
+        {
+            "name": "account_logout_ok",
+            "value": "Signed out"
+        },
+        {
+            "name": "account_kit_init_failed",
+            "value": "HUAWEI ID sign-in could not start. Try again later or update the system."
+        },
+        {
+            "name": "account_logout_failed",
+            "value": "Sign-out failed. Please try again."
+        }
+    ]
+}

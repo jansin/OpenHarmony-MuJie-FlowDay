@@ -1,0 +1,10 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "FlowDay：本地优先的日常任务、时间线与复盘；支持主题、提醒与数据备份。",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {}
+}
+

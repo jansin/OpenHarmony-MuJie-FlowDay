@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "<PATH_TO_RELEASE>.cer",
+          "keyAlias": "<KEY_ALIAS>",
+          "keyPassword": "<KEY_PASSWORD_OR_ENCRYPTED>",
+          "profile": "<PATH_TO_PROFILE>.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "<PATH_TO_KEYSTORE>.p12",
+          "storePassword": "<STORE_PASSWORD_OR_ENCRYPTED>"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.0(20)",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

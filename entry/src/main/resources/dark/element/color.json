@@ -1,0 +1,180 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#0D0D0C"
+    },
+    {
+      "name": "page_background",
+      "value": "#0D0D0C"
+    },
+    {
+      "name": "page_background_soft",
+      "value": "#0D0F0E"
+    },
+    {
+      "name": "home_background_warm",
+      "value": "#10100F"
+    },
+    {
+      "name": "brand_orange",
+      "value": "#F2F2EA"
+    },
+    {
+      "name": "progress_track_home",
+      "value": "#2A2A26"
+    },
+    {
+      "name": "progress_orange_tone",
+      "value": "#F2F2EA"
+    },
+    {
+      "name": "progress_green_tone",
+      "value": "#A8A89F"
+    },
+    {
+      "name": "task_checkbox_done_bg",
+      "value": "#4ADE80"
+    },
+    {
+      "name": "streak_pill_bg",
+      "value": "#252520"
+    },
+    {
+      "name": "surface",
+      "value": "#171715"
+    },
+    {
+      "name": "surface_muted",
+      "value": "#22221E"
+    },
+    {
+      "name": "surface_selected",
+      "value": "#2B2B25"
+    },
+    {
+      "name": "surface_warm",
+      "value": "#22221E"
+    },
+    {
+      "name": "surface_blue",
+      "value": "#20201D"
+    },
+    {
+      "name": "surface_purple",
+      "value": "#282824"
+    },
+    {
+      "name": "primary",
+      "value": "#4ADE80"
+    },
+    {
+      "name": "primary_dark",
+      "value": "#22C55E"
+    },
+    {
+      "name": "secondary",
+      "value": "#BEBEB4"
+    },
+    {
+      "name": "warning",
+      "value": "#D2B06F"
+    },
+    {
+      "name": "purple",
+      "value": "#C4B5FD"
+    },
+    {
+      "name": "text_primary",
+      "value": "#F2F2EA"
+    },
+    {
+      "name": "text_title",
+      "value": "#FAFAF3"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#B2B2A8"
+    },
+    {
+      "name": "text_muted",
+      "value": "#818178"
+    },
+    {
+      "name": "button_muted",
+      "value": "#252520"
+    },
+    {
+      "name": "white",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "danger_text",
+      "value": "#F0A29B"
+    },
+    {
+      "name": "danger_bg",
+      "value": "#33201F"
+    },
+    {
+      "name": "tag_bg",
+      "value": "#24241F"
+    },
+    {
+      "name": "success",
+      "value": "#BEBEB4"
+    },
+    {
+      "name": "timeline_pending",
+      "value": "#68685F"
+    },
+    {
+      "name": "timeline_line",
+      "value": "#30302A"
+    },
+    {
+      "name": "border_subtle",
+      "value": "#27272A"
+    },
+    {
+      "name": "overlay_scrim",
+      "value": "#99000000"
+    },
+    {
+      "name": "shadow_soft",
+      "value": "#33000000"
+    },
+    {
+      "name": "transparent",
+      "value": "#00000000"
+    },
+    {
+      "name": "glass_page_bg",
+      "value": "#0C0A12"
+    },
+    {
+      "name": "glass_surface",
+      "value": "#2EFFFFFF"
+    },
+    {
+      "name": "glass_surface_soft",
+      "value": "#18FFFFFF"
+    },
+    {
+      "name": "glass_border",
+      "value": "#28FFFFFF"
+    },
+    {
+      "name": "glass_border_subtle",
+      "value": "#14FFFFFF"
+    },
+    {
+      "name": "glass_shadow",
+      "value": "#38000000"
+    },
+    {
+      "name": "glass_tint",
+      "value": "#559575F7"
+    }
+  ]
+}

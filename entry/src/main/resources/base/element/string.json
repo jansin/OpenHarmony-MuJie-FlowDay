@@ -1,0 +1,1584 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "FlowDay cross-device context assistant"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "FlowDay"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "FlowDay"
+    },
+    {
+      "name": "FlowDayFormAbility_desc",
+      "value": "FlowDay 桌面服务卡片"
+    },
+    {
+      "name": "form_flowday_card_desc",
+      "value": "今日状态、下一任务、专注倒计时与完成率"
+    },
+    {
+      "name": "form_card_title",
+      "value": "FlowDay"
+    },
+    {
+      "name": "app_title",
+      "value": "FlowDay"
+    },
+    {
+      "name": "app_subtitle",
+      "value": "跨设备情境助手"
+    },
+    {
+      "name": "tab_timeline",
+      "value": "今日"
+    },
+    {
+      "name": "tab_tasks",
+      "value": "任务"
+    },
+    {
+      "name": "tab_focus",
+      "value": "专注"
+    },
+    {
+      "name": "tab_review",
+      "value": "复盘"
+    },
+    {
+      "name": "tab_settings",
+      "value": "设置"
+    },
+    {
+      "name": "home_greeting",
+      "value": "晚上好！"
+    },
+    {
+      "name": "home_greeting_morning",
+      "value": "早上好 ☀️"
+    },
+    {
+      "name": "home_greeting_afternoon",
+      "value": "下午好"
+    },
+    {
+      "name": "home_greeting_evening",
+      "value": "晚上好 🌙"
+    },
+    {
+      "name": "home_weekly_tasks",
+      "value": "本周任务"
+    },
+    {
+      "name": "home_weekly_placeholder_title_1",
+      "value": "写下今天第一件小事"
+    },
+    {
+      "name": "home_weekly_placeholder_title_2",
+      "value": "给明天留一点复盘时间"
+    },
+    {
+      "name": "home_weekly_placeholder_cat_1",
+      "value": "今日焦点"
+    },
+    {
+      "name": "home_weekly_placeholder_cat_2",
+      "value": "明日预备"
+    },
+    {
+      "name": "home_weekly_placeholder_pri_1",
+      "value": "起步"
+    },
+    {
+      "name": "home_weekly_placeholder_pri_2",
+      "value": "节奏"
+    },
+    {
+      "name": "home_today_tasks",
+      "value": "今日任务"
+    },
+    {
+      "name": "home_headline_habits",
+      "value": "一起养成今日节奏 🙌"
+    },
+    {
+      "name": "home_next_reminder_title",
+      "value": "下一提醒"
+    },
+    {
+      "name": "home_task_category_default",
+      "value": "今日"
+    },
+    {
+      "name": "home_feature_card_title",
+      "value": "今日 FlowDay"
+    },
+    {
+      "name": "home_feature_card_subtitle",
+      "value": "把握当下每一件小事"
+    },
+    {
+      "name": "home_feature_progress_label",
+      "value": "进度"
+    },
+    {
+      "name": "home_streak_secondary_title",
+      "value": "连胜打卡"
+    },
+    {
+      "name": "home_streak_secondary_sub",
+      "value": "坚持会带来复利"
+    },
+    {
+      "name": "home_section_in_progress",
+      "value": "进行中"
+    },
+    {
+      "name": "home_tasks_pending_suffix",
+      "value": "项待处理"
+    },
+    {
+      "name": "home_today_tasks_empty_title",
+      "value": "今天还没有任务"
+    },
+    {
+      "name": "home_today_tasks_empty_hint",
+      "value": "点右下角圆形「+」添加第一条，从一件事起步。"
+    },
+    {
+      "name": "home_in_progress_all_done_title",
+      "value": "进行中暂无任务"
+    },
+    {
+      "name": "home_in_progress_all_done_hint",
+      "value": "今日待办已全部勾选完成。可在「任务」页筛选查看已完成项。"
+    },
+    {
+      "name": "task_time_not_set",
+      "value": "未设置时间"
+    },
+    {
+      "name": "tasks_page_title",
+      "value": "任务项目"
+    },
+    {
+      "name": "tasks_showing_suffix",
+      "value": "项正在显示"
+    },
+    {
+      "name": "tasks_search_placeholder_new",
+      "value": "搜索任务、状态或优先级"
+    },
+    {
+      "name": "archive_done_enhanced",
+      "value": "归档已完成"
+    },
+    {
+      "name": "copy_list_enhanced",
+      "value": "复制列表"
+    },
+    {
+      "name": "no_matching_tasks_title",
+      "value": "没有匹配任务"
+    },
+    {
+      "name": "no_matching_tasks_detail",
+      "value": "调整筛选条件，或从今日页新增任务。"
+    },
+    {
+      "name": "focus_session_title",
+      "value": "专注会话"
+    },
+    {
+      "name": "focus_running_subtitle",
+      "value": "正在专注"
+    },
+    {
+      "name": "focus_ready_subtitle",
+      "value": "选择模式并开始"
+    },
+    {
+      "name": "focus_goal_placeholder_new",
+      "value": "这次要完成什么？"
+    },
+    {
+      "name": "focus_pomodoro",
+      "value": "番茄"
+    },
+    {
+      "name": "focus_deep",
+      "value": "深度"
+    },
+    {
+      "name": "focus_flow",
+      "value": "心流"
+    },
+    {
+      "name": "minute_5_short",
+      "value": "5 分"
+    },
+    {
+      "name": "minute_15_short",
+      "value": "15 分"
+    },
+    {
+      "name": "minute_25_short",
+      "value": "25 分"
+    },
+    {
+      "name": "minute_45_short",
+      "value": "45 分"
+    },
+    {
+      "name": "minute_60_short",
+      "value": "60 分"
+    },
+    {
+      "name": "minute_90_short",
+      "value": "90 分"
+    },
+    {
+      "name": "review_page_title",
+      "value": "复盘"
+    },
+    {
+      "name": "review_page_subtitle",
+      "value": "今日进度摘要"
+    },
+    {
+      "name": "review_chart_this_week",
+      "value": "本周"
+    },
+    {
+      "name": "review_chart_today_short",
+      "value": "今天"
+    },
+    {
+      "name": "review_dashboard_streak",
+      "value": "连胜\n天数"
+    },
+    {
+      "name": "review_dashboard_done_today",
+      "value": "今日\n完成"
+    },
+    {
+      "name": "review_dashboard_avg_focus",
+      "value": "日均\n专注"
+    },
+    {
+      "name": "review_dashboard_avg_focus_none",
+      "value": "—"
+    },
+    {
+      "name": "review_dashboard_best_day",
+      "value": "高效\n日"
+    },
+    {
+      "name": "review_30day_card_title",
+      "value": "近30日平均完成率"
+    },
+    {
+      "name": "review_30day_card_subtitle",
+      "value": "仅统计当日有任务的日期"
+    },
+    {
+      "name": "review_top_priority_title",
+      "value": "主要优先级"
+    },
+    {
+      "name": "review_top_priority_sub",
+      "value": "近30天任务条目统计"
+    },
+    {
+      "name": "review_top_priority_entries_unit",
+      "value": "条"
+    },
+    {
+      "name": "completed_title",
+      "value": "已完成"
+    },
+    {
+      "name": "focus_runs_label",
+      "value": "专注\n次数"
+    },
+    {
+      "name": "focus_minutes_label",
+      "value": "专注分钟"
+    },
+    {
+      "name": "next_up_title",
+      "value": "下一步"
+    },
+    {
+      "name": "settings_page_title",
+      "value": "设置"
+    },
+    {
+      "name": "settings_page_subtitle",
+      "value": "数据、提醒与偏好"
+    },
+    {
+      "name": "settings_back",
+      "value": "返回"
+    },
+    {
+      "name": "settings_section_general",
+      "value": "通用"
+    },
+    {
+      "name": "settings_section_data",
+      "value": "数据与安全"
+    },
+    {
+      "name": "settings_section_reminders",
+      "value": "提醒"
+    },
+    {
+      "name": "settings_section_about",
+      "value": "关于与支持"
+    },
+    {
+      "name": "settings_nav_theme_title",
+      "value": "外观与主题"
+    },
+    {
+      "name": "settings_nav_theme_sub",
+      "value": "主题色与深浅色"
+    },
+    {
+      "name": "settings_nav_ai_title",
+      "value": "AI 服务"
+    },
+    {
+      "name": "settings_nav_ai_sub",
+      "value": "AI 服务商与 API 配置"
+    },
+    {
+      "name": "settings_detail_ai",
+      "value": "AI 服务配置"
+    },
+    {
+      "name": "ai_service_purpose_title",
+      "value": "AI 在 FlowDay 中的用途"
+    },
+    {
+      "name": "ai_service_purpose_body",
+      "value": "在联网环境下，AI 可用于把口语化的待办拆成可执行条目、辅助生成复盘摘要等；是否调用以及调用频率取决于您的操作。\n\n下方配置用于接入对话模型（服务商、API Key 或自建 HTTPS 接口），以及可选的「远程拆分」地址。请求仅发往您填写的服务端，不由 FlowDay 托管。"
+    },
+    {
+      "name": "ai_service_config_hint",
+      "value": "配置接入方式后即可使用上述能力；留空 API 或地址则相关功能走本地规则。"
+    },
+    {
+      "name": "settings_nav_templates_title",
+      "value": "自动化模板"
+    },
+    {
+      "name": "settings_nav_templates_sub",
+      "value": "一键进入常用场景，并生成下一步行动"
+    },
+    {
+      "name": "settings_nav_reminders_title",
+      "value": "提醒事项"
+    },
+    {
+      "name": "settings_nav_reminders_sub",
+      "value": "待处理与每日清单"
+    },
+    {
+      "name": "settings_nav_data_title",
+      "value": "数据与备份"
+    },
+    {
+      "name": "settings_nav_data_sub",
+      "value": "导出信封备份、合并或替换导入、清空"
+    },
+    {
+      "name": "settings_nav_about_title",
+      "value": "关于 FlowDay"
+    },
+    {
+      "name": "settings_nav_about_sub",
+      "value": "版本信息与使用引导"
+    },
+    {
+      "name": "settings_detail_theme",
+      "value": "外观与主题"
+    },
+    {
+      "name": "settings_detail_templates",
+      "value": "自动化模板"
+    },
+    {
+      "name": "settings_detail_reminders",
+      "value": "提醒事项"
+    },
+    {
+      "name": "settings_detail_about",
+      "value": "关于与支持"
+    },
+    {
+      "name": "settings_ai_section_title",
+      "value": "远程 AI（可选）"
+    },
+    {
+      "name": "settings_ai_split_hint",
+      "value": "碎片拆分接口 HTTPS URL"
+    },
+    {
+      "name": "settings_quick_actions_title",
+      "value": "快捷指令"
+    },
+    {
+      "name": "settings_quick_action_add_task",
+      "value": "添加任务"
+    },
+    {
+      "name": "settings_quick_action_start_focus",
+      "value": "开始专注"
+    },
+    {
+      "name": "settings_quick_action_view_report",
+      "value": "查看周报"
+    },
+    {
+      "name": "settings_quick_action_export",
+      "value": "导出数据"
+    },
+    {
+      "name": "ai_provider_label",
+      "value": "服务商"
+    },
+    {
+      "name": "ai_provider_name_custom",
+      "value": "自定义 HTTP"
+    },
+    {
+      "name": "ai_provider_name_ernern",
+      "value": "文心一言"
+    },
+    {
+      "name": "ai_provider_name_openai",
+      "value": "OpenAI"
+    },
+    {
+      "name": "ai_provider_name_siliconflow",
+      "value": "硅基流动"
+    },
+    {
+      "name": "ai_provider_button_custom",
+      "value": "自定义"
+    },
+    {
+      "name": "ai_provider_button_ernern",
+      "value": "文心"
+    },
+    {
+      "name": "ai_provider_button_siliconflow",
+      "value": "硅基"
+    },
+    {
+      "name": "ai_api_key_label",
+      "value": "API Key"
+    },
+    {
+      "name": "ai_api_key_placeholder",
+      "value": "请输入 API Key"
+    },
+    {
+      "name": "ai_endpoint_label",
+      "value": "接口地址"
+    },
+    {
+      "name": "ai_endpoint_placeholder",
+      "value": "https://your-server.example/v1/chat"
+    },
+    {
+      "name": "ai_model_label",
+      "value": "模型名称"
+    },
+    {
+      "name": "ai_model_placeholder",
+      "value": "例如：gpt-3.5-turbo"
+    },
+    {
+      "name": "settings_reminder_list_title",
+      "value": "当前提醒"
+    },
+    {
+      "name": "settings_open_guide_button",
+      "value": "打开使用引导"
+    },
+    {
+      "name": "data_management_title",
+      "value": "数据管理"
+    },
+    {
+      "name": "export_data_title",
+      "value": "导出数据"
+    },
+    {
+      "name": "export_data_detail",
+      "value": "复制带版本与导出时间的 JSON（仍兼容旧版裸备份格式）"
+    },
+    {
+      "name": "import_data_title",
+      "value": "导入数据"
+    },
+    {
+      "name": "import_data_detail",
+      "value": "从剪贴板恢复；可合并日记录或整库替换"
+    },
+    {
+      "name": "settings_data_local_card_title",
+      "value": "当前本地数据"
+    },
+    {
+      "name": "data_backup_capability_hint",
+      "value": "导入前会校验日期与快照字段；合并时保留本机主题、外观与 AI 配置。"
+    },
+    {
+      "name": "import_backup_dialog_title",
+      "value": "确认导入剪贴板备份"
+    },
+    {
+      "name": "import_backup_merge_hint",
+      "value": "合并：按日期合并日记录，同日以备份为准；主题与 AI 等保留本机。"
+    },
+    {
+      "name": "import_backup_replace_hint",
+      "value": "替换：整库以备份为准（含主题、模板与提醒），并取消已安排的系统提醒。"
+    },
+    {
+      "name": "import_backup_merge_action",
+      "value": "合并日记录"
+    },
+    {
+      "name": "import_backup_replace_action",
+      "value": "全部替换"
+    },
+    {
+      "name": "import_backup_ok_merge",
+      "value": "已合并日记录并保存"
+    },
+    {
+      "name": "clear_data_title",
+      "value": "清空所有数据"
+    },
+    {
+      "name": "clear_data_detail",
+      "value": "需要二次确认"
+    },
+    {
+      "name": "clear_data_confirm_title",
+      "value": "确认清空所有数据"
+    },
+    {
+      "name": "clear_data_confirm_detail",
+      "value": "这会删除任务、时间线、提醒、模板、AI 地址和外观设置，并回到初始状态。"
+    },
+    {
+      "name": "clear_data_confirm_action",
+      "value": "清空"
+    },
+    {
+      "name": "settings_data_week_report_title",
+      "value": "生成近 7 日周报"
+    },
+    {
+      "name": "settings_data_week_report_detail",
+      "value": "汇总最近一周已保存记录中的完成率与专注概况，并记入时间线"
+    },
+    {
+      "name": "settings_data_month_report_title",
+      "value": "生成近 30 日月报"
+    },
+    {
+      "name": "settings_data_month_report_detail",
+      "value": "汇总最近一月概况并记入时间线"
+    },
+    {
+      "name": "settings_data_copy_report_title",
+      "value": "复制阶段报告全文"
+    },
+    {
+      "name": "settings_data_copy_report_detail",
+      "value": "将最近一次生成的周报或月报文本复制到剪贴板"
+    },
+    {
+      "name": "settings_data_archive_done_title",
+      "value": "归档今日已完成任务"
+    },
+    {
+      "name": "settings_data_archive_done_detail",
+      "value": "从今日任务列表移除已完成项（可在时间线查看归档记录）"
+    },
+    {
+      "name": "toast_clear_all_done",
+      "value": "已清空所有本地数据"
+    },
+    {
+      "name": "no_completed_tasks_detail",
+      "value": "还没有完成项，先完成一个最小行动。"
+    },
+    {
+      "name": "no_open_tasks_detail",
+      "value": "当前没有待办任务，可以进入复盘或安排明天。"
+    },
+    {
+      "name": "reminder_title_new",
+      "value": "提醒中心"
+    },
+    {
+      "name": "reminder_title_input",
+      "value": "提醒内容"
+    },
+    {
+      "name": "theme_appearance_title",
+      "value": "主题与外观"
+    },
+    {
+      "name": "about_flowday_detail_new",
+      "value": "FlowDay 将任务、状态切换和专注会话放进一个轻量的每日工作流。"
+    },
+    {
+      "name": "timeline_home_title",
+      "value": "今日时间线"
+    },
+    {
+      "name": "status_switch_menu",
+      "value": "切换情境"
+    },
+    {
+      "name": "task_section_next",
+      "value": "下一步行动"
+    },
+    {
+      "name": "task_section_today",
+      "value": "今天"
+    },
+    {
+      "name": "review_dashboard_title",
+      "value": "今日复盘"
+    },
+    {
+      "name": "review_done_block",
+      "value": "今日完成"
+    },
+    {
+      "name": "review_open_block",
+      "value": "未完成"
+    },
+    {
+      "name": "review_tomorrow_tip",
+      "value": "明日建议"
+    },
+    {
+      "name": "focus_immersive_title",
+      "value": "专注目标"
+    },
+    {
+      "name": "focus_immersive_footer",
+      "value": "保持专注，积累今日的专注分钟数。"
+    },
+    {
+      "name": "mine_section_title",
+      "value": "设置与同步"
+    },
+    {
+      "name": "mine_section_subtitle",
+      "value": "提醒、跨设备、模板与隐私"
+    },
+    {
+      "name": "quick_add_expand",
+      "value": "快速添加任务"
+    },
+    {
+      "name": "timeline_fab_hint",
+      "value": "点右下角 + 可整理碎片事项并快速添加到今日任务"
+    },
+    {
+      "name": "timeline_no_next_step",
+      "value": "暂无待办，可在任务页或右下角 + 添加"
+    },
+    {
+      "name": "jump_tasks_short",
+      "value": "任务"
+    },
+    {
+      "name": "jump_focus_short",
+      "value": "专注"
+    },
+    {
+      "name": "jump_timeline_short",
+      "value": "时间线"
+    },
+    {
+      "name": "task_tab_quick_hint",
+      "value": "在此管理筛选；时间线页适合按时间浏览。"
+    },
+    {
+      "name": "toast_task_added_one",
+      "value": "已添加到今日任务"
+    },
+    {
+      "name": "toast_manual_task_title_required",
+      "value": "请先填写任务标题"
+    },
+    {
+      "name": "tasks_open_timeline_add",
+      "value": "去时间线添加任务"
+    },
+    {
+      "name": "task_filter_empty_title",
+      "value": "没有匹配的任务"
+    },
+    {
+      "name": "task_filter_empty_detail",
+      "value": "试试清空搜索或切换到「全部」「待办」等筛选。"
+    },
+    {
+      "name": "toast_tasks_added_batch",
+      "value": "已整理并添加任务"
+    },
+    {
+      "name": "review_stat_go_tasks",
+      "value": "查看任务清单"
+    },
+    {
+      "name": "about_section_title",
+      "value": "关于 FlowDay"
+    },
+    {
+      "name": "about_tagline_short",
+      "value": "跨设备情境助手 · 时间线与专注复盘"
+    },
+    {
+      "name": "next_step_prefix",
+      "value": "下一步："
+    },
+    {
+      "name": "today_done",
+      "value": "今日完成"
+    },
+    {
+      "name": "focus_countdown",
+      "value": "专注倒计时"
+    },
+    {
+      "name": "current_focus",
+      "value": "当前专注"
+    },
+    {
+      "name": "completion_rate",
+      "value": "完成率"
+    },
+    {
+      "name": "today_progress",
+      "value": "今日进度"
+    },
+    {
+      "name": "dashboard_hint",
+      "value": "FlowDay 正在把任务、状态和设备接续成一条工作流"
+    },
+    {
+      "name": "date_today",
+      "value": "今日"
+    },
+    {
+      "name": "date_tomorrow",
+      "value": "明日"
+    },
+    {
+      "name": "date_history",
+      "value": "历史"
+    },
+    {
+      "name": "service_card_title",
+      "value": "原子化服务卡片"
+    },
+    {
+      "name": "service_card_subtitle",
+      "value": "桌面展示当前状态、下一个任务和专注倒计时"
+    },
+    {
+      "name": "service_card_preview",
+      "value": "卡片预览"
+    },
+    {
+      "name": "next_task",
+      "value": "下一个任务"
+    },
+    {
+      "name": "focus_time",
+      "value": "专注时间"
+    },
+    {
+      "name": "open_tasks",
+      "value": "待办"
+    },
+    {
+      "name": "current_status_card",
+      "value": "当前状态卡片"
+    },
+    {
+      "name": "running",
+      "value": "运行中"
+    },
+    {
+      "name": "idle",
+      "value": "待机"
+    },
+    {
+      "name": "context_status",
+      "value": "情境状态"
+    },
+    {
+      "name": "context_status_subtitle",
+      "value": "让设备按你现在的场景接管提醒和工作流"
+    },
+    {
+      "name": "focus_mode",
+      "value": "专注模式"
+    },
+    {
+      "name": "focus_mode_subtitle",
+      "value": "一句话告诉 FlowDay 现在要守住什么"
+    },
+    {
+      "name": "focus_goal_placeholder",
+      "value": "输入当前专注目标"
+    },
+    {
+      "name": "minute_25",
+      "value": "25 分钟"
+    },
+    {
+      "name": "minute_45",
+      "value": "45 分钟"
+    },
+    {
+      "name": "minute_90",
+      "value": "90 分钟"
+    },
+    {
+      "name": "start_focus",
+      "value": "开始专注"
+    },
+    {
+      "name": "pause_focus",
+      "value": "暂停专注"
+    },
+    {
+      "name": "focus_pause_chip",
+      "value": "暂停"
+    },
+    {
+      "name": "focus_start_chip",
+      "value": "开始"
+    },
+    {
+      "name": "focus_ring_caption",
+      "value": "专注时间"
+    },
+    {
+      "name": "reset",
+      "value": "重置"
+    },
+    {
+      "name": "ai_task_title",
+      "value": "AI 任务整理"
+    },
+    {
+      "name": "ai_task_subtitle",
+      "value": "把碎片事项整理成可执行下一步"
+    },
+    {
+      "name": "capture_placeholder",
+      "value": "例如：明天交报告，下午联系客户，晚上复习英语"
+    },
+    {
+      "name": "organize_action",
+      "value": "整理成下一步行动"
+    },
+    {
+      "name": "copy_review",
+      "value": "复制复盘文本"
+    },
+    {
+      "name": "copy_summary",
+      "value": "复制今日摘要"
+    },
+    {
+      "name": "clipboard_ok",
+      "value": "已复制到剪贴板"
+    },
+    {
+      "name": "clipboard_fail",
+      "value": "复制失败，请重试"
+    },
+    {
+      "name": "copy_period_report",
+      "value": "复制周报/月报文本"
+    },
+    {
+      "name": "copy_task_list",
+      "value": "复制当前列表（含筛选）"
+    },
+    {
+      "name": "copy_task_list_empty",
+      "value": "当前没有可复制任务"
+    },
+    {
+      "name": "copy_timeline_list",
+      "value": "复制当前时间线（含筛选）"
+    },
+    {
+      "name": "copy_timeline_empty",
+      "value": "当前没有可复制的时间线"
+    },
+    {
+      "name": "ai_split_url_title",
+      "value": "可选 · 远程拆分接口"
+    },
+    {
+      "name": "ai_split_url_subtitle",
+      "value": "填写自建 HTTPS 接口地址：POST JSON {\"text\":\"…\"}，返回 {\"lines\":[\"…\"]}. 留空则始终使用本地规则；请求发往您配置的地址，不由 FlowDay 托管。"
+    },
+    {
+      "name": "ai_split_url_placeholder",
+      "value": "https://your-server.example/api/split"
+    },
+    {
+      "name": "internet_permission_reason",
+      "value": "仅在填写远程拆分地址并向您的服务器发送碎片文本时使用网络。"
+    },
+    {
+      "name": "ai_split_permission_denied",
+      "value": "未授予网络权限，已跳过远程拆分；本次使用本地规则。"
+    },
+    {
+      "name": "ai_split_remote_failed",
+      "value": "远程拆分不可用（网络异常或接口未返回有效条目），已改用本地规则。"
+    },
+    {
+      "name": "ai_split_nothing_extracted",
+      "value": "未能拆出有效事项，请用逗号、分号或换行分隔多条内容。"
+    },
+    {
+      "name": "quick_add_title",
+      "value": "快速新增任务"
+    },
+    {
+      "name": "quick_add_subtitle",
+      "value": "手动记录一个明确行动，并绑定当前情境"
+    },
+    {
+      "name": "manual_task_placeholder",
+      "value": "例如：给导师发论文修改版"
+    },
+    {
+      "name": "add_task_dialog_title",
+      "value": "添加任务"
+    },
+    {
+      "name": "add_to_today",
+      "value": "添加到今日任务"
+    },
+    {
+      "name": "device_handoff",
+      "value": "跨设备接续"
+    },
+    {
+      "name": "device_handoff_subtitle",
+      "value": "把当前状态分发给最合适的设备"
+    },
+    {
+      "name": "automation_templates",
+      "value": "自动化模板"
+    },
+    {
+      "name": "automation_templates_subtitle",
+      "value": "一键进入常用场景，并生成下一步行动"
+    },
+    {
+      "name": "apply",
+      "value": "套用"
+    },
+    {
+      "name": "custom_template_name_placeholder",
+      "value": "给当前场景起一个模板名"
+    },
+    {
+      "name": "custom_template_hint",
+      "value": "保存当前情境、专注时长、专注目标和默认优先级。"
+    },
+    {
+      "name": "save_template",
+      "value": "保存模板"
+    },
+    {
+      "name": "delete_template",
+      "value": "删除"
+    },
+    {
+      "name": "open_reminders",
+      "value": "待处理提醒"
+    },
+    {
+      "name": "due_reminders",
+      "value": "已到点"
+    },
+    {
+      "name": "reminder_title_placeholder",
+      "value": "提醒内容，留空则使用下一任务"
+    },
+    {
+      "name": "reminder_time_placeholder",
+      "value": "时间，例如 16:30"
+    },
+    {
+      "name": "reminder_time_section_title",
+      "value": "提醒时间"
+    },
+    {
+      "name": "reminder_time_picker_hint",
+      "value": "使用下方滚轮选择（24 小时制）"
+    },
+    {
+      "name": "add_reminder",
+      "value": "添加提醒"
+    },
+    {
+      "name": "reminder_done",
+      "value": "已处理"
+    },
+    {
+      "name": "reminder_due",
+      "value": "已到点"
+    },
+    {
+      "name": "reminder_waiting",
+      "value": "等待中"
+    },
+    {
+      "name": "reminder_expired",
+      "value": "已过期"
+    },
+    {
+      "name": "reminder_future",
+      "value": "未到日"
+    },
+    {
+      "name": "reminder_belongs_prefix",
+      "value": "归属日"
+    },
+    {
+      "name": "complete_reminder",
+      "value": "完成"
+    },
+    {
+      "name": "empty_reminders_title",
+      "value": "暂无提醒"
+    },
+    {
+      "name": "empty_reminders_detail",
+      "value": "给下一任务设置一个时间，FlowDay 会在提醒中心标记到点状态。"
+    },
+    {
+      "name": "today_tasks",
+      "value": "今日任务"
+    },
+    {
+      "name": "today_tasks_subtitle",
+      "value": "点按任务即可切换完成状态"
+    },
+    {
+      "name": "archive_done",
+      "value": "归档完成"
+    },
+    {
+      "name": "change_priority",
+      "value": "优先级"
+    },
+    {
+      "name": "edit_task",
+      "value": "编辑"
+    },
+    {
+      "name": "edit_task_title",
+      "value": "编辑任务"
+    },
+    {
+      "name": "task_editor_field_title",
+      "value": "任务标题"
+    },
+    {
+      "name": "task_editor_field_date",
+      "value": "日期"
+    },
+    {
+      "name": "task_editor_field_time",
+      "value": "时间"
+    },
+    {
+      "name": "task_editor_field_priority",
+      "value": "优先级"
+    },
+    {
+      "name": "task_time_placeholder",
+      "value": "时间或阶段，例如 10:30"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "save_task",
+      "value": "保存"
+    },
+    {
+      "name": "delete_task_title",
+      "value": "确认删除任务"
+    },
+    {
+      "name": "confirm_delete",
+      "value": "删除"
+    },
+    {
+      "name": "delete_task",
+      "value": "删除"
+    },
+    {
+      "name": "task_search_placeholder",
+      "value": "搜索任务、时间、状态或优先级"
+    },
+    {
+      "name": "focus_result_title",
+      "value": "记录专注成果"
+    },
+    {
+      "name": "focus_result_placeholder",
+      "value": "写下这一段完成了什么、遇到什么阻塞，或下一步要接什么。"
+    },
+    {
+      "name": "skip",
+      "value": "跳过"
+    },
+    {
+      "name": "save_result",
+      "value": "保存成果"
+    },
+    {
+      "name": "history_stats_title",
+      "value": "历史完成率"
+    },
+    {
+      "name": "history_stats_subtitle",
+      "value": "按已保存日期汇总任务完成情况。"
+    },
+    {
+      "name": "history_done_total",
+      "value": "累计完成"
+    },
+    {
+      "name": "history_average_rate",
+      "value": "平均完成率"
+    },
+    {
+      "name": "history_day_count",
+      "value": "记录天数"
+    },
+    {
+      "name": "history_best_day",
+      "value": "最高完成日"
+    },
+    {
+      "name": "period_report_title",
+      "value": "周报 / 月报"
+    },
+    {
+      "name": "period_report_subtitle",
+      "value": "把已保存日期汇总成阶段报告，方便复盘和复制。"
+    },
+    {
+      "name": "generate_weekly_report",
+      "value": "生成周报"
+    },
+    {
+      "name": "generate_monthly_report",
+      "value": "生成月报"
+    },
+    {
+      "name": "onboarding_title",
+      "value": "开始使用 FlowDay"
+    },
+    {
+      "name": "onboarding_subtitle",
+      "value": "用一个页面管理今天的状态、下一步行动、专注计时和晚间复盘。"
+    },
+    {
+      "name": "onboarding_step_status",
+      "value": "先选当前情境"
+    },
+    {
+      "name": "onboarding_step_status_detail",
+      "value": "专注、通勤、会议、学习和休息会影响下一步建议。"
+    },
+    {
+      "name": "onboarding_step_capture",
+      "value": "把碎片写进 AI 整理"
+    },
+    {
+      "name": "onboarding_step_capture_detail",
+      "value": "当前版本在本地模拟拆分，不会调用外部大模型服务。"
+    },
+    {
+      "name": "onboarding_step_focus",
+      "value": "启动一段专注"
+    },
+    {
+      "name": "onboarding_step_focus_detail",
+      "value": "25、45、90 分钟预设会同步到状态卡片和时间线。"
+    },
+    {
+      "name": "onboarding_step_review",
+      "value": "晚上生成复盘"
+    },
+    {
+      "name": "onboarding_step_review_detail",
+      "value": "复盘和摘要会按日期保存，方便明天继续。"
+    },
+    {
+      "name": "onboarding_privacy_note",
+      "value": "数据说明：当前任务、时间线、复盘和引导状态保存在本机关系型数据库（RDB）；原子化服务卡片仅展示应用内已有摘要；真实 AI 接入前不会上传你的任务内容。"
+    },
+    {
+      "name": "onboarding_start",
+      "value": "进入今天"
+    },
+    {
+      "name": "privacy_title",
+      "value": "隐私与数据说明"
+    },
+    {
+      "name": "privacy_subtitle",
+      "value": "当前 MVP 以本地可控为主，后续接入 AI 或跨设备同步前需要再次确认。"
+    },
+    {
+      "name": "view_guide",
+      "value": "查看引导"
+    },
+    {
+      "name": "theme_title",
+      "value": "主题色"
+    },
+    {
+      "name": "theme_subtitle",
+      "value": "切换关键按钮、状态和统计高亮颜色。"
+    },
+    {
+      "name": "appearance_title",
+      "value": "外观"
+    },
+    {
+      "name": "appearance_subtitle",
+      "value": "浅色、深色或跟随系统；与主题色组合使用。"
+    },
+    {
+      "name": "appearance_system",
+      "value": "跟随系统"
+    },
+    {
+      "name": "appearance_light",
+      "value": "浅色"
+    },
+    {
+      "name": "appearance_dark",
+      "value": "深色"
+    },
+    {
+      "name": "privacy_local_title",
+      "value": "本地存储"
+    },
+    {
+      "name": "privacy_local_detail",
+      "value": "任务、时间线、复盘、摘要和日期记录保存在本机关系型数据库（RDB）；首次启动会从旧版 Preferences 自动迁移并清空旧键。"
+    },
+    {
+      "name": "privacy_ai_title",
+      "value": "AI 状态"
+    },
+    {
+      "name": "privacy_ai_detail",
+      "value": "复盘与摘要默认为本地规则；碎片区可在设置中填写自建 HTTPS 拆分接口，请求体与响应格式见「可选·远程拆分接口」说明，流量发往您配置的地址。"
+    },
+    {
+      "name": "privacy_card_title",
+      "value": "卡片数据"
+    },
+    {
+      "name": "privacy_card_detail",
+      "value": "应用内预览与桌面服务卡片展示同一套本地摘要（状态、下一任务、倒计时、完成率）；保存数据后会尝试刷新已添加的卡片。"
+    },
+    {
+      "name": "about_privacy_open_policy",
+      "value": "查看隐私政策（网页）"
+    },
+    {
+      "name": "toast_open_link_failed",
+      "value": "无法打开链接，请检查网络或系统浏览器"
+    },
+    {
+      "name": "copy_day_snapshot_export",
+      "value": "复制当日快照文本（备份）"
+    },
+    {
+      "name": "copy_day_snapshot_detail",
+      "value": "导出当日摘要到剪贴板，体积小于完整备份"
+    },
+    {
+      "name": "copy_full_store_backup",
+      "value": "复制完整数据备份（JSON）"
+    },
+    {
+      "name": "ai_split_url_https_only",
+      "value": "远程拆分仅支持以 https:// 开头的地址，已改用本地规则。"
+    },
+    {
+      "name": "import_backup_from_clipboard",
+      "value": "从剪贴板导入备份（JSON）"
+    },
+    {
+      "name": "import_backup_clipboard_empty",
+      "value": "剪贴板中没有文本，请先复制完整备份 JSON。"
+    },
+    {
+      "name": "import_backup_invalid",
+      "value": "无法解析：请使用本应用「复制完整数据备份」生成的 JSON。"
+    },
+    {
+      "name": "import_backup_ok",
+      "value": "已导入并保存，界面数据已替换为备份内容。"
+    },
+    {
+      "name": "import_backup_fail",
+      "value": "导入失败，请检查剪贴板权限或 JSON 是否完整。"
+    },
+    {
+      "name": "empty_tasks_title",
+      "value": "没有匹配任务"
+    },
+    {
+      "name": "empty_tasks_detail",
+      "value": "换一个筛选条件，或添加一个新的下一步行动。"
+    },
+    {
+      "name": "timeline_title",
+      "value": "今日时间线"
+    },
+    {
+      "name": "timeline_subtitle",
+      "value": "把状态、任务和复盘串成一天的流"
+    },
+    {
+      "name": "empty_timeline_title",
+      "value": "暂无时间线记录"
+    },
+    {
+      "name": "empty_timeline_detail",
+      "value": "完成一次专注、切换状态或新增任务后，这里会自动出现记录。"
+    },
+    {
+      "name": "review_title",
+      "value": "晚间复盘"
+    },
+    {
+      "name": "review_subtitle",
+      "value": "完成了什么，拖延了什么，明天先做什么"
+    },
+    {
+      "name": "generate_ai_review",
+      "value": "生成 AI 复盘"
+    },
+    {
+      "name": "generate_today_summary",
+      "value": "生成今日摘要"
+    },
+    {
+      "name": "reset_today",
+      "value": "重置今日"
+    },
+    {
+      "name": "priority_urgent",
+      "value": "紧急"
+    },
+    {
+      "name": "priority_important",
+      "value": "重要"
+    },
+    {
+      "name": "priority_normal",
+      "value": "普通"
+    },
+    {
+      "name": "filter_all",
+      "value": "全部"
+    },
+    {
+      "name": "filter_todo",
+      "value": "待办"
+    },
+    {
+      "name": "filter_high",
+      "value": "高优先"
+    },
+    {
+      "name": "filter_done",
+      "value": "已完成"
+    },
+    {
+      "name": "filter_task",
+      "value": "任务"
+    },
+    {
+      "name": "filter_focus",
+      "value": "专注"
+    },
+    {
+      "name": "filter_review",
+      "value": "复盘"
+    },
+    {
+      "name": "device_phone",
+      "value": "手机"
+    },
+    {
+      "name": "device_watch",
+      "value": "手表"
+    },
+    {
+      "name": "device_tablet",
+      "value": "平板"
+    },
+    {
+      "name": "device_screen",
+      "value": "智慧屏"
+    },
+    {
+      "name": "device_phone_role",
+      "value": "快速入口"
+    },
+    {
+      "name": "device_watch_role",
+      "value": "状态触发"
+    },
+    {
+      "name": "device_tablet_role",
+      "value": "整理看板"
+    },
+    {
+      "name": "device_screen_role",
+      "value": "晚间复盘"
+    },
+    {
+      "name": "tasks_data_date_label",
+      "value": "数据日期："
+    },
+    {
+      "name": "review_quick_nav_hint",
+      "value": "复盘时可随时回到时间线、任务或专注页继续执行。"
+    },
+    {
+      "name": "focus_quick_nav_hint",
+      "value": "开始专注前可先确认任务与时间线安排。"
+    },
+    {
+      "name": "toast_no_done_to_archive",
+      "value": "暂无已完成任务可归档"
+    },
+    {
+      "name": "toast_reset_today_done",
+      "value": "当日数据已重置"
+    },
+    {
+      "name": "toast_reminder_added",
+      "value": "已添加提醒"
+    },
+    {
+      "name": "toast_period_report_updated",
+      "value": "阶段报告已更新"
+    },
+    {
+      "name": "toast_save_failed",
+      "value": "本地保存失败，请稍后重试"
+    },
+    {
+      "name": "toast_load_failed",
+      "value": "读取本地数据失败"
+    },
+    {
+      "name": "reminder_time_invalid",
+      "value": "请使用 24 小时格式时间，例如 16:30"
+    },
+    {
+      "name": "focus_goal_required",
+      "value": "请先填写专注目标再开始计时"
+    },
+    {
+      "name": "focus_custom_minutes_suffix",
+      "value": "分钟（自定义时长）"
+    },
+    {
+      "name": "network_info_permission_reason",
+      "value": "用于判断网络连接与华为账号服务"
+    },
+    {
+      "name": "agent_reminder_permission_reason",
+      "value": "用于在到点由系统下发提醒通知（可选，拒绝后仍保留本地提醒列表）"
+    },
+    {
+      "name": "account_not_logged_in",
+      "value": "未登录"
+    },
+    {
+      "name": "account_tap_bind_hint",
+      "value": "点击使用华为账号一键登录并绑定"
+    },
+    {
+      "name": "account_huawei_bound_hint",
+      "value": "已绑定华为账号"
+    },
+    {
+      "name": "account_login_sheet_title",
+      "value": "华为账号一键登录"
+    },
+    {
+      "name": "account_login_sheet_close",
+      "value": "关闭"
+    },
+    {
+      "name": "account_bind_success",
+      "value": "华为账号绑定成功"
+    },
+    {
+      "name": "account_logout",
+      "value": "退出登录"
+    },
+    {
+      "name": "account_logout_ok",
+      "value": "已退出华为账号"
+    },
+    {
+      "name": "account_kit_init_failed",
+      "value": "华为账号登录组件初始化失败，请稍后重试或更新系统"
+    },
+    {
+      "name": "account_logout_failed",
+      "value": "退出登录失败，请稍后重试"
+    }
+  ]
+}
