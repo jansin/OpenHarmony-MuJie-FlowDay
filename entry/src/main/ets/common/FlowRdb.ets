@@ -5,6 +5,7 @@ import { FlowDayRecord, SNAPSHOT_KEY } from './FlowTypes';
 const DB_NAME: string = 'FlowDayMain.db';
 const TABLE_KV: string = 'flowday_kv';
 const TABLE_DAY: string = 'flowday_day';
+const DAY_BATCH_SIZE: number = 32;
 const DB_VERSION: number = 1;
 
 export class FlowRdb {
@@ -64,15 +65,18 @@ export class FlowRdb {
 
   /** 按日期规范化存储：与整包 KV 双写，便于日后按日查询或增量同步 */
   static async syncDayRecords(store: relationalStore.RdbStore, records: FlowDayRecord[]): Promise<void> {
-    if (records.length === 0) {
-      return;
-    }
-    for (let i = 0; i < records.length; i++) {
-      const rec = records[i];
-      const json = JSON.stringify(rec);
+    for (let start = 0; start < records.length; start += DAY_BATCH_SIZE) {
+      const placeholders: string[] = [];
+      const args: string[] = [];
+      const end: number = Math.min(start + DAY_BATCH_SIZE, records.length);
+      for (let i = start; i < end; i++) {
+        const rec: FlowDayRecord = records[i];
+        placeholders.push('(?, ?)');
+        args.push(rec.dateKey, JSON.stringify(rec));
+      }
       await store.executeSql(
-        `INSERT OR REPLACE INTO ${TABLE_DAY} (date_key, snapshot_json) VALUES (?, ?)`,
-        [rec.dateKey, json]
+        `INSERT OR REPLACE INTO ${TABLE_DAY} (date_key, snapshot_json) VALUES ${placeholders.join(',')}`,
+        args
       );
     }
   }
